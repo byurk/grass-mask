@@ -4106,7 +4106,38 @@ def my_form_open(dialog, layer, feature):
           </editWidget>
         </field>
         <field configurationFlags="NoFlag" name="verdict">
-          <editWidget type="">
+          <editWidget type="ValueMap">
+            <config>
+              <Option type="Map">
+                <Option type="List" name="map">
+                  <Option type="Map">
+                    <Option type="invalid" name=""/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="grass" name="grass"/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="woodland" name="woodland"/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="wetland" name="wetland"/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="water" name="water"/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="other" name="other"/>
+                  </Option>
+                  <Option type="Map">
+                    <Option type="QString" value="unsure" name="unsure"/>
+                  </Option>
+                </Option>
+              </Option>
+            </config>
+          </editWidget>
+        </field>
+        <field configurationFlags="NoFlag" name="notes">
+          <editWidget type="TextEdit">
             <config>
               <Option/>
             </config>
