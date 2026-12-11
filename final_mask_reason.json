@@ -1,14 +1,18 @@
 {
   "output": "outputs/cover_map/final_mask_reason.tif",
-  "codes": ["0 kept", "1 hand mask", "2 big woodland candidate (not grass)", "3 small woodland candidate (not grass)", "4 water candidate (not grass)", "5 lidar canopy 3 m or taller"],
+  "codes": ["0 kept", "1 hand mask", "2 big woodland candidate (not grass)", "3 small woodland candidate (not grass)", "4 water candidate (not grass)", "5 lidar canopy 3 m or taller", "6 lush green candidate (not grass)", "7 over 90% live with canopy 1 m or taller"],
   "height_rule_m": 3,
+  "bush_rule": {
+    "live_above": 0.9,
+    "lidar_as_gridded_m": 1
+  },
   "height_source": "grass-mask/review/lidar_canopy_height_2m.tif, 3x3 minimum applied, nearest-cell resampling",
   "rule": "cell centre; first rule that applies; blank verdict counts as not grass",
-  "grass_mask_commit": "c95013cc54ab59efc97078dbb151736a05ee76c8",
-  "grass_mask_uncommitted": false,
+  "grass_mask_commit": "79d0ed5cc8f1fb7dd7b6c514a044e5672a8cfdfa",
+  "grass_mask_uncommitted": true,
   "model_dune_commit": "dccf1c95eca478b8ec883bc91a4e6c6e67a15f5e",
-  "model_dune_uncommitted": false,
-  "kept_m2": 332436.4145,
-  "date": "2026-12-10 20:03:05",
+  "model_dune_uncommitted": true,
+  "kept_m2": 327230.1694,
+  "date": "2026-12-11 08:18:48",
   "host": "euler"
 }
