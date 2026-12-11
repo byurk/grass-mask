@@ -1,0 +1,14 @@
+{
+  "output": "outputs/cover_map/final_mask_reason.tif",
+  "codes": ["0 kept", "1 hand mask", "2 big woodland candidate (not grass)", "3 small woodland candidate (not grass)", "4 water candidate (not grass)", "5 lidar canopy 3 m or taller"],
+  "height_rule_m": 3,
+  "height_source": "grass-mask/review/lidar_canopy_height_2m.tif, 3x3 minimum applied, nearest-cell resampling",
+  "rule": "cell centre; first rule that applies; blank verdict counts as not grass",
+  "grass_mask_commit": "c95013cc54ab59efc97078dbb151736a05ee76c8",
+  "grass_mask_uncommitted": false,
+  "model_dune_commit": "dccf1c95eca478b8ec883bc91a4e6c6e67a15f5e",
+  "model_dune_uncommitted": false,
+  "kept_m2": 332436.4145,
+  "date": "2026-12-10 20:03:05",
+  "host": "euler"
+}
