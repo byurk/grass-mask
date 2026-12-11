@@ -8,11 +8,11 @@
   },
   "height_source": "grass-mask/review/lidar_canopy_height_2m.tif, 3x3 minimum applied, nearest-cell resampling",
   "rule": "cell centre; first rule that applies; blank verdict counts as not grass",
-  "grass_mask_commit": "4d421f7d14f2a547b0e23457debf2f16c7d6e992",
+  "grass_mask_commit": "3119c3aa25bf145bf3003a8c771b2f61e76bfa98",
   "grass_mask_uncommitted": false,
   "model_dune_commit": "901f549b2931a498af3a6fbfc0af90977579e2b6",
   "model_dune_uncommitted": false,
-  "kept_m2": 327230.1694,
-  "date": "2026-12-11 08:23:01",
+  "kept_m2": 314702.2904,
+  "date": "2026-12-11 09:58:55",
   "host": "euler"
 }
